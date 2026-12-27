@@ -1,0 +1,30 @@
+[application]
+name = "gym-nfc"
+default_platform = "android"
+out_dir = "dist"
+asset_dir = "assets"
+
+[web.app]
+title = "gym nfc"
+
+[bundle]
+icon = [
+    "assets/icon_256.png",
+    "assets/gym_nfc_wristband_logo.png"
+]
+identifier = "com.gymnfc.app"
+publisher = "gym nfc"
+copyright = "Copyright 2026"
+category = "Utility"
+short_description = "Gestión de etiquetas NFC NDEF para gimnasio"
+long_description = "Lee, guarda y prepara escritura de registros NDEF en etiquetas propias (pulseras de acceso)."
+
+[bundle.android]
+min_sdk_version = 24
+target_sdk_version = 34
+# Permiso NFC (lectura/escritura NDEF en etiquetas propias)
+permissions = [
+    "android.permission.NFC",
+    "android.permission.INTERNET"
+]
+# El logo se usa como icono de la app
